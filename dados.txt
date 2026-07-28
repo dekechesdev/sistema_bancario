@@ -1,0 +1,11 @@
+[PESSOAS]
+João;Silva;25;123.456.789-00
+Maria;Santos;30;987.654.321-00
+
+[BANCOS]
+Banco do Brasil;12.345.678/0001-00;1
+Caixa;98.765.432/0001-00;2
+
+[CONTAS]
+corrente;1;1000.00;senha123;123.456.789-00;1;50.00
+poupanca;2;500.00;senha456;987.654.321-00;2;0.5;0.2
